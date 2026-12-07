@@ -2,7 +2,7 @@
   const background=document.querySelector('.ambient');
   const layers=Array.from(background.querySelectorAll('video'));
   const control=document.querySelector('#ambient-motion');
-  const scenes=['hike','football','heroes','interview','enduro-forest','enduro-sunset','jaecoo','mercedes','porsche','tank'];
+  const scenes=['hike','football','fvvsr','heroes','interview','enduro-forest','enduro-sunset','jaecoo','mercedes','porsche','tank'];
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   let running=!reduced.matches,language=document.documentElement.lang;
   let target=0,position=0,frame=0;
